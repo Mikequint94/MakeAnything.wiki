@@ -6,19 +6,29 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users` - returns the user information for the User Search feature
++ `GET /api/users/:id` - returns the specific user's information
 + `POST /api/users` - sign up
 
-### `chirps`
-+ `GET /api/chirps` - returns relevant chirps (filtered by `data`/`params`)
-+ `GET /api/chirps/:id` - returns chirp
-+ `POST /api/chirps` - creates a chirp
-+ `PATCH /api/chirps/:id` - edit a chirp
-+ `DELETE /api/chirps/:id` - remove a chirp
+### `session`
++ `POST /api/session` - logs in a user
++ `DELETE /api/session` - logs out a user
 
-### `likes`
-+ `POST /api/likes` - like a chirp
-+ `DELETE /api/likes` - unlike a chirp
+### `projects`
++ `GET /api/projects` - returns all or relevant projects (filtered by `data`/`params`)
++ `GET /api/projects/:id` - returns single project
++ `POST /api/projects` - creates a project
++ `PATCH /api/projects/:id` - edit a project
+
+### `steps`
++ `GET /api/steps` - returns all or relevant steps (filtered by `data`/`params`)
++ `POST /api/steps` - creates a step
++ `PATCH /api/steps/:id` - edits a step
++ `DELETE /api/steps/:id - deletes a step
+
+### `comments`
++ `GET /api/comments` - returns all or relevant comments (filtered by `data`/`params`)
++ `POST /api/comments` - create a comment
++ `DELETE /api/comments/:id` - delete a comment
 
 Note: likes does not include a `GET` route because we will have these routes render the `api/chirps/show.json.jbuilder` view. See [Sample State](sample-state).
 
