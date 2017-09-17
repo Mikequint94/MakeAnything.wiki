@@ -23,22 +23,21 @@
 + `GET /api/steps` - returns all or relevant steps (filtered by `data`/`params`)
 + `POST /api/steps` - creates a step
 + `PATCH /api/steps/:id` - edits a step
-+ `DELETE /api/steps/:id - deletes a step
++ `DELETE /api/steps/:id` - deletes a step
 
 ### `comments`
 + `GET /api/comments` - returns all or relevant comments (filtered by `data`/`params`)
 + `POST /api/comments` - create a comment
 + `DELETE /api/comments/:id` - delete a comment
 
-Note: likes does not include a `GET` route because we will have these routes render the `api/chirps/show.json.jbuilder` view. See [Sample State](sample-state).
-
 ---
 
 ## Frontend Routes
 + `/login`
 + `/signup`
-+ `/feed` - chirp feed, homepage
-+ `/users/:userId` - user profile
-+ `/chirps/new` - create a chirp
-+ `/chirps/:chirpId` - chirp show
-+ `/chirps/:chirpId/edit` - update a chirp
++ `/` - project feed, homepage
++ `/explore/:search_query` - search page
++ `/member/:username` - user profile
++ `/projects/new` - create a project
++ `/projects/:project_name` - project show
++ `/projects/:project_name/edit` - edit a project
