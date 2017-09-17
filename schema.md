@@ -60,3 +60,5 @@
 + `user_id` references `users`  
 + `project_id` references `projects`
 + index on `[:project_id, :user_id], unique: true`
++ `comments` belong to a `user`
++ `comments` belong to a `project`
