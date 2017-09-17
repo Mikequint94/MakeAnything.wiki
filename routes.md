@@ -1,8 +1,5 @@
 # Routes
 
-
-###INCOMPLETE
-
 ## API Endpoints
 
 ### `users`
@@ -33,8 +30,8 @@
 ---
 
 ## Frontend Routes
-+ `/login`
-+ `/signup`
++ `/login` - login page
++ `/signup` - signup page
 + `/` - project feed, homepage
 + `/explore/:search_query` - search page
 + `/member/:username` - user profile
