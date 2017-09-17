@@ -13,17 +13,22 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
+
++ 'users' have many 'projects
   
-## `chirps`
+## `projects`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
+| `title`              | string    | not null                       |
+| `img_url`            | string    | not null                       |
+| `description`        | string    | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `author_id` references `users`  
++ 'projects' belong to 'users
   
 ## `likes`
 | column name       | data type | details                        |
