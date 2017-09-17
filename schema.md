@@ -1,7 +1,5 @@
 # Database Schema
 
-###INCOMPLETE
-
 ## `users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
