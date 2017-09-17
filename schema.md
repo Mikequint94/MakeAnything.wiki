@@ -15,6 +15,7 @@
 | `updated_at`      | datetime  | not null                  |
 
 + `users` have many `projects`
++ `users` have many `comments`
   
 ## `projects`
 | column name          | data type | details                        |
@@ -32,6 +33,7 @@
 + `author_id` references `users`  
 + `projects` belong to a `user`
 + `projects` have many `steps`
++ `projects` have many `comments`
   
 ## `steps`
 | column name          | data type | details                        |
