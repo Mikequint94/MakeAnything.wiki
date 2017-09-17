@@ -14,7 +14,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ 'users' have many 'projects
++ `users` have many `projects`
   
 ## `projects`
 | column name          | data type | details                        |
@@ -22,23 +22,41 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
 | `img_url`            | string    | not null                       |
+| `video_url`          | string    |                                |
+| `description_img_url`| string    |                                |
 | `description`        | string    | not null                       |
 | `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `author_id` references `users`  
-+ 'projects' belong to 'users
++ `projects` belong to a `user`
++ `projects` have many `steps`
   
-## `likes`
+## `steps`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `title`              | string    | not null                       |
+| `img_url`            | string    |                                |
+| `video_url`          | string    |                                |
+| `description`        | string    | not null                       |
+| `project_id`         | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `steps` belong to a `project`
+
+## `comments`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
+| `body`            | string    | not null                       |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `chirp_id`        | integer   | not null, indexed, foreign key |             
+| `project_id`      | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `chirp_id` references `chirps`
-+ index on `[:chirp_id, :user_id], unique: true`
++ `project_id` references `projects`
++ index on `[:project_id, :user_id], unique: true`
