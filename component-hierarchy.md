@@ -1,5 +1,7 @@
 # React Component Hierarchy
 
+###INCOMPLETE
+
 ## Functional Component Hierarchy
 + `Root`
   + `App`
