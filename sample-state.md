@@ -1,7 +1,5 @@
 # Sample State
 
-###INCOMPLETE
-
 ```js
 {
   entities: {
