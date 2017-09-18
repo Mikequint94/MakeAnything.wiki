@@ -13,9 +13,9 @@
     + `SessionButtonsContainer` + `SessionButtons`
       + State: `session`
 
-  + `ProjectsSearchIndexContainer` + `ProjectsSearchIndex`
-    + Route: `/#/explore/:search_query`
-    + State: `ui`
+    + `ProjectsSearchIndexContainer` + `ProjectsSearchIndex`
+      + Route: `/#/explore/:search_query`
+      + State: `ui`
       + Components:
         + `ProjectsSearchIndexItem`
         + State: none (will be made with separate ajax)
