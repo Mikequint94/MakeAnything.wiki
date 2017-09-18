@@ -13,6 +13,13 @@
     + `SessionButtonsContainer` + `SessionButtons`
       + State: `session`
 
+  + `ProjectsSearchIndexContainer` + `ProjectsSearchIndex`
+    + Route: `/#/explore/:search_query`
+    + State: `ui`
+      + Components:
+        + `ProjectsSearchIndexItem`
+        + State: none (will be made with separate ajax)
+
 **Note:** All other components are rendered inside of `MainPage`
 
 ## Projects
@@ -46,11 +53,3 @@
 + `SessionFormContainer` + `SessionForm`
   + Route: `/#/login` and `/#/signup`
   + State: `errors.login`
-
-## ProjectsSearch
-+ `ProjectsSearchIndexContainer` + `ProjectsSearchIndex`
-  + Route: `/#/explore/:search_query`
-  + State: `ui`
-  + Components:
-    + `ProjectsSearchIndexItem`
-    + State: none (will be made with separate ajax)
