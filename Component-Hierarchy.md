@@ -1,7 +1,5 @@
 # React Component Hierarchy
 
-###INCOMPLETE
-
 ## Functional Component Hierarchy
 + `Root`
   + `App`
@@ -17,27 +15,31 @@
 
 **Note:** All other components are rendered inside of `MainPage`
 
-## Chirps
-+ `ChirpIndexContainer` + `ChirpIndex`
-  + Route: `/#/dashboard`
-  + State: `chirps`, `users`
+## Projects
++ `ProjectIndexContainer` + `ProjectIndex`
+  + Route: `/#/`
+  + State: `projects`, `users`
   + Components:
-      + `ChirpIndexItem`
-        + State: `chirps[:id]`, `users[:id]`, `ui`
+      + `ProjectIndexItem`
+        + State: `projects[:id]`, `users[:id]`, `ui`
 
-+ `ProfileIndexContainer` + `ChirpIndex`
-  + Route: `/#/users/:userId`
-  + State: `chirps`, `users`
++ `CommentsContainer` + `CommentsIndex`
+  + Route: `/#/projects/:project_name`
+  + State: `projects`, `comments`, `user`
   + Components:
-    + `ChirpIndexItem`
-      + State: `chirps[:id]`, `users[:id]`, `ui`
+    + `CommentsIndexItem`
+      + State: `comments[:id]`, `users[:id]`, `projects[:id]`, `ui`
 
-+ `ChirpShowContainer` + `ChirpShow`
-  + Route: `/#/chirps/:chirpId`
-  + State: `chirps[:id]`, `users[:id]`, `ui`
++ `ProjectShowContainer` + `ProjectShow`
+  + Route: `/#/projects/:project_name`
+  + State: `projects[:id]`, `users[:id]`, `ui`
 
-+ `ChirpFormContainer` + `ChirpForm`
-  + Route: `/#/chirps/new`
++ `StepShowContainer` + `StepShow`
+  + Route: `/#/projects/:project_name`
+  + State: `projects[:id]`, `users[:id]`, `steps`, `ui`
+
++ `ProjectFormContainer` + `ProjectForm`
+  + Route: `/#/projects/new`
   + State:`errors.chirpForm`
 
 ## Session
@@ -45,10 +47,10 @@
   + Route: `/#/login` and `/#/signup`
   + State: `errors.login`
 
-## UsersSearch
-+ `UserSearchIndexContainer` + `UserSearchIndex`
-  + Route: `/#/`
+## ProjectsSearch
++ `ProjectsSearchIndexContainer` + `ProjectsSearchIndex`
+  + Route: `/#/explore/:search_query`
   + State: `ui`
   + Components:
-    + `UserSearchIndexItem`
+    + `ProjectsSearchIndexItem`
     + State: none (will be made with separate ajax)
